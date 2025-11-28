@@ -1,0 +1,5 @@
+{
+  "name": "NEW App",
+  "description": "Smart invoice extraction with auto-learning templates and line-item processing.",
+  "requestFramePermissions": []
+}
